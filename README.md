@@ -1,6 +1,6 @@
 ![Gadget Commerce — Order and inventory management coursework archive](docs/assets/cover.png)
 
-# Gadget Commerce (`Progetto_LAB_INF`)
+# B2B Order & Inventory Management (*Stampe Gadget*)
 
 Academic *Informatics Laboratory* (*Laboratorio d'Informatica*) coursework archive describing a command-line B2B gadget-printing inventory and order management program in **C** (University of Bari Aldo Moro, 2022).
 
